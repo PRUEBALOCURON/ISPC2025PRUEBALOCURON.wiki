@@ -1,25 +1,36 @@
-# 🧪 Práctica de Reuniones - LOCURON
+# 📝 PRÁCTICA DE REUNIONES - LOCURON
 
-**Última práctica:** [dd/mm/aaaa]  
-*(Simulación para el proyecto Grupo B)*
+**Última actualización:** [dd/mm/aaaa]  
+*(Entrenamiento para proyecto Grupo B)*
 
 ---
 
-### 📝 Plantilla de Práctica
+## 🧪 PLANTILLA DE SIMULACIÓN
 
-**Fecha simulada:** [dd/mm/aaaa]  
+**Fecha práctica:** [dd/mm/aaaa]  
 **Hora:** [--:--]  
-**Participantes:** @TuUsuario  
+**Participante:** @TuUsuario  
 
-#### 🔄 Agenda de Práctica
-1. Simular revisión de tareas  
-2. Practicar registro de acuerdos  
-3. Probar formato de wiki  
+### 📌 AGENDA DE PRÁCTICA
+1. Simulación de revisión de tareas  
+2. Prueba de formato de actas  
+3. Ejercicio de asignación de responsabilidades  
 
-#### ✅ Tareas simuladas
+### ✅ TAREAS SIMULADAS
 - [ ] Crear rama `feature/practica-wiki`  
-- [ ] Editar README.md  
+- [ ] Editar archivo `README.md`  
 
-#### ⚠️ Dificultades de prueba
-- [Describir error ficticio]  
-*(Solución practicada: [...])*
+### ⚠️ ERRORES DE PRÁCTICA
+- [Descripción del error simulado]  
+*(Solución probada: [...])*
+
+---
+
+## 💻 EJEMPLO COMPLETO
+### 05/11/2023 - Sesión de Práctica  
+**Participante:** @TuUsuario  
+**Tareas:**  
+- [x] Probar formato de checklist  
+- [ ] Simular conflicto de merge  
+**Errores:**  
+- Push rechazado (Solución: `git pull --rebase`)
