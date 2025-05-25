@@ -1,7 +1,7 @@
 # 📝 PRÁCTICA DE REUNIONES - LOCURON
 
 **Última actualización:** [dd/mm/aaaa]  
-*(Entrenamiento para proyecto Grupo B)*
+*(Entrenamiento para proyecto Grupo B)*  
 
 ---
 
@@ -22,7 +22,7 @@
 
 ### ⚠️ ERRORES DE PRÁCTICA
 - [Descripción del error simulado]  
-*(Solución probada: [...])*
+*(Solución probada: [...])*  
 
 ---
 
@@ -33,4 +33,4 @@
 - [x] Probar formato de checklist  
 - [ ] Simular conflicto de merge  
 **Errores:**  
-- Push rechazado (Solución: `git pull --rebase`)
+- Push rechazado (Solución: `git pull --rebase`)  
